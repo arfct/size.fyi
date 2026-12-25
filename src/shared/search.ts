@@ -1,13 +1,16 @@
 import type { Device } from './types';
 
 function haystack(d: Device): string {
-  return [d.name, d.make ?? '', d.model ?? '', ...(d.aliases ?? [])].join(' ').toLowerCase();
+  return [d.name, d.make ?? '', d.model ?? '', ...(d.aliases ?? []), d.rumored ? 'rumored' : '']
+    .join(' ')
+    .toLowerCase();
 }
 
 // Suggestions shown when the search box is empty: ranked by `rank` descending (name as a stable
 // tiebreak), excluding anything already in the comparison. When the comparison already holds one or
 // more catalog devices, suggestions are narrowed to those same categories (size class / type) so we
 // surface peers of what's being compared; with an empty or custom-only comparison, no such filter.
+// Rumored devices are never suggested: someone has to ask for one.
 export function suggestDevices(
   devices: Device[],
   categories: Set<string>,
@@ -15,7 +18,7 @@ export function suggestDevices(
   limit = 4,
 ): Device[] {
   return devices
-    .filter((d) => !exclude.has(d.slug))
+    .filter((d) => !d.rumored && !exclude.has(d.slug))
     .filter((d) => categories.size === 0 || categories.has(d.category))
     .slice()
     .sort((a, b) => (b.rank ?? 0) - (a.rank ?? 0) || a.name.localeCompare(b.name))

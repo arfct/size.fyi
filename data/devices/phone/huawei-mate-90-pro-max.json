@@ -1,0 +1,21 @@
+{
+  "slug": "huawei-mate-90-pro-max",
+  "name": "Huawei Mate 90 Pro Max",
+  "make": "Huawei",
+  "rank": 74,
+  "category": "phone",
+  "h": 164.5,
+  "w": 78.7,
+  "d": 8.2,
+  "year": 2026,
+  "aliases": ["mate 90 pro max"],
+  "source": "https://www.gsmarena.com/huawei_mate_90_pro_max_5g-14982.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 159.0,
+    "w": 73.7,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

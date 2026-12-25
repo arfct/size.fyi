@@ -172,6 +172,10 @@ export default function SearchDevices({ onAddCustom }: { onAddCustom: (name: str
                       </>
                     )}
                   </span>
+                  {/* Its own box, so a long name truncates before this does. */}
+                  {row.kind === 'device' && row.device.rumored ? (
+                    <span className="shrink-0 text-[13px] text-stone-400">Rumored</span>
+                  ) : null}
                 </button>
               );
             })}

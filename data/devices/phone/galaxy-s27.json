@@ -1,0 +1,22 @@
+{
+  "slug": "galaxy-s27",
+  "name": "Galaxy S27",
+  "make": "Samsung",
+  "rank": 85,
+  "category": "phone",
+  "h": 149.8,
+  "w": 71.9,
+  "d": 7.3,
+  "year": 2027,
+  "rumored": true,
+  "aliases": ["s27", "samsung s27"],
+  "source": "https://www.notebookcheck.net/Samsung-Galaxy-S27-leaks-in-pictures-without-S27-Ultra-s-new-camera-module.1379267.0.html",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 144.2,
+    "w": 67.5,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "motorola-razr-plus-2026",
+  "name": "Motorola Razr+ (2026)",
+  "make": "Motorola",
+  "rank": 72,
+  "category": "phone",
+  "year": 2026,
+  "aliases": ["razr+", "razr plus", "razr plus 2026"],
+  "source": "https://www.gsmarena.com/motorola_razr+_2026-14639.php",
+  "defaultState": "closed",
+  "states": [
+    {
+      "label": "closed",
+      "h": 88.1,
+      "w": 74,
+      "d": 15.3,
+      "radius": 18,
+      "radiusAxis": "z",
+      "seam": true,
+      "screen": {
+        "h": 77.4,
+        "w": 65.8,
+        "radius": 8
+      },
+      "rotation": "cw"
+    },
+    {
+      "label": "open",
+      "h": 171.4,
+      "w": 74,
+      "d": 7.1,
+      "radius": 11,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 162.1,
+        "w": 66.6,
+        "radius": 8
+      },
+      "rotation": "cw"
+    }
+  ]
+}

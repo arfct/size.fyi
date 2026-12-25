@@ -9,7 +9,16 @@
   "w": 43.7,
   "d": 8.6,
   "year": 2025,
-  "aliases": ["galaxy watch 8", "galaxy watch8", "watch 8", "galaxy watch 8 44"],
+  "aliases": [
+    "galaxy watch 8",
+    "galaxy watch8",
+    "watch 8",
+    "galaxy watch 8 44",
+    "galaxy watch 9",
+    "galaxy watch9",
+    "watch 9",
+    "galaxy watch 9 44"
+  ],
   "source": "samsung.com",
   "radius": 16,
   "radiusAxis": "z",

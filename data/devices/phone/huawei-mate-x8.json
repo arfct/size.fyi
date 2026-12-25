@@ -1,0 +1,43 @@
+{
+  "slug": "huawei-mate-x8",
+  "name": "Huawei Mate X8",
+  "make": "Huawei",
+  "rank": 77,
+  "category": "phone",
+  "year": 2026,
+  "aliases": ["mate x8", "mate x8 open", "mate x8 folded"],
+  "source": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
+  "defaultState": "closed",
+  "states": [
+    {
+      "label": "closed",
+      "h": 156.9,
+      "w": 77.3,
+      "d": 9,
+      "radius": 11,
+      "radiusAxis": "z",
+      "radiusInner": 2,
+      "seam": true,
+      "screen": {
+        "h": 150.7,
+        "w": 69.8,
+        "radius": 8
+      },
+      "rotation": "cw"
+    },
+    {
+      "label": "open",
+      "h": 156.9,
+      "w": 152,
+      "d": 4.2,
+      "radius": 9,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 149.8,
+        "w": 144.7,
+        "radius": 8
+      },
+      "rotation": "cw"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "galaxy-s26-plus",
+  "name": "Galaxy S26+",
+  "make": "Samsung",
+  "rank": 82,
+  "category": "phone",
+  "h": 158.4,
+  "w": 75.8,
+  "d": 7.3,
+  "year": 2026,
+  "aliases": ["s26+", "s26 plus", "galaxy s26 plus"],
+  "source": "https://www.gsmarena.com/samsung_galaxy_s26+_5g-14457.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 154.5,
+    "w": 71.3,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

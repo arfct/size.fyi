@@ -1,0 +1,20 @@
+{
+  "slug": "xiaomi-pad-9-pro",
+  "name": "Xiaomi Pad 9 Pro",
+  "make": "Xiaomi",
+  "rank": 68,
+  "category": "tablet",
+  "h": 279.1,
+  "w": 192,
+  "d": 5.8,
+  "year": 2026,
+  "aliases": ["mi pad 9 pro"],
+  "source": "https://www.gsmarena.com/xiaomi_pad_9_pro-14960.php",
+  "radius": 9,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 264.1,
+    "w": 176.3,
+    "radius": 5
+  }
+}

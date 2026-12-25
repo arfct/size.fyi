@@ -1,0 +1,44 @@
+{
+  "slug": "motorola-razr-flex-27",
+  "name": "Motorola Razr Flex 27",
+  "make": "Motorola",
+  "rank": 84,
+  "category": "phone",
+  "year": 2027,
+  "rumored": true,
+  "aliases": ["razr flex", "razr flex 27", "razr flex 2027"],
+  "source": "https://www.androidheadlines.com/2026/12/motorola-razr-flex-27-vs-iphone-duo-galaxy-z-fold-8.html",
+  "defaultState": "closed",
+  "states": [
+    {
+      "label": "closed",
+      "h": 110,
+      "w": 76,
+      "d": 12.6,
+      "radius": 11,
+      "radiusAxis": "z",
+      "radiusInner": 2,
+      "seam": true,
+      "screen": {
+        "h": 105.5,
+        "w": 69.3,
+        "radius": 8
+      },
+      "rotation": "cw"
+    },
+    {
+      "label": "open",
+      "h": 110,
+      "w": 149,
+      "d": 5.8,
+      "radius": 9,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 103.7,
+        "w": 141.9,
+        "radius": 8
+      },
+      "rotation": "cw"
+    }
+  ]
+}

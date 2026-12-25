@@ -71,6 +71,9 @@ export interface Device {
   rank?: number; // suggestion weight; higher surfaces sooner (default 0)
   url?: string; // optional link to the product / info page
   year?: number;
+  // Not announced yet: the dimensions are leaked, not the maker's. Everything that names the device says
+  // so, and it's found by searching rather than suggested. Dropped when official dimensions replace them.
+  rumored?: boolean;
   aliases?: string[];
   slugAliases?: string[]; // former slugs of a renamed device; old URLs keep resolving
   source?: string;
@@ -88,6 +91,12 @@ export interface Device {
   // mirror the default state (filled in by the catalog build) so single-state consumers keep working.
   states?: DeviceState[];
   defaultState?: string; // label of the state used when none is chosen; defaults to states[0]
+}
+// A device's name where it travels without the app around it (share cards, page titles), so a leaked
+// size is never passed along as an official one.
+export function itemLabel(item: ComparisonItem): string {
+  if (item.kind === 'custom') return item.name;
+  return item.device.rumored ? `${item.device.name} (rumored)` : item.device.name;
 }
 export interface Catalog {
   version: number;

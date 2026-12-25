@@ -9,6 +9,7 @@ import {
   type Device,
   defaultStateLabel,
   itemDims,
+  itemLabel,
   rotationOf,
 } from './types.ts';
 
@@ -113,6 +114,6 @@ export function geometryFingerprint(items: ComparisonItem[]): string {
 // Geometry still comes from the shared fingerprint rather than being re-derived, so the two can't drift
 // on the part they have in common.
 export function cardFingerprint(items: ComparisonItem[]): string {
-  const names = items.map((i) => (i.kind === 'device' ? i.device.name : i.name)).join('|');
+  const names = items.map(itemLabel).join('|');
   return fnv1a(`${names};${geometryFingerprint(items)}`);
 }

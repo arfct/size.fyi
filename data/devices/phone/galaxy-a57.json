@@ -1,0 +1,21 @@
+{
+  "slug": "galaxy-a57",
+  "name": "Galaxy A57",
+  "make": "Samsung",
+  "rank": 68,
+  "category": "phone",
+  "h": 161.5,
+  "w": 76.8,
+  "d": 6.9,
+  "year": 2026,
+  "aliases": ["a57", "samsung a57"],
+  "source": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 154.5,
+    "w": 71.3,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

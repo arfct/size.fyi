@@ -1,0 +1,22 @@
+{
+  "slug": "galaxy-s27-pro",
+  "name": "Galaxy S27 Pro",
+  "make": "Samsung",
+  "rank": 86,
+  "category": "phone",
+  "h": 154.1,
+  "w": 73.8,
+  "d": 8,
+  "year": 2027,
+  "rumored": true,
+  "aliases": ["s27 pro", "samsung s27 pro"],
+  "source": "https://www.gsmarena.com/samsung_galaxy_s27_pro_dimensions_and_screen_size_leak_viaproduction_cad_files-news-75959.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 148.7,
+    "w": 70.5,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

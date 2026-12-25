@@ -58,3 +58,12 @@ test('suggestDevices excludes already-added slugs', () => {
   const out = suggestDevices(suggestFixture, new Set(['phone']), new Set(['phone-hi']), 4);
   expect(out.map((d) => d.slug)).toEqual(['phone-mid', 'phone-lo']);
 });
+
+test('a rumored device is findable but never suggested', () => {
+  const list = [...suggestFixture, D('phone-next', 'Phone Next', { rank: 100, rumored: true })];
+  expect(suggestDevices(list, new Set(['phone']), new Set(), 4).map((d) => d.slug)).not.toContain(
+    'phone-next',
+  );
+  expect(searchDevices(list, 'next').map((d) => d.slug)).toEqual(['phone-next']);
+  expect(searchDevices(list, 'rumored').map((d) => d.slug)).toEqual(['phone-next']);
+});

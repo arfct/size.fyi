@@ -1,0 +1,16 @@
+{
+  "slug": "huawei-mate-90-pro",
+  "name": "Huawei Mate 90 Pro",
+  "make": "Huawei",
+  "rank": 72,
+  "category": "phone",
+  "h": 161.9,
+  "w": 75.7,
+  "d": 8,
+  "year": 2026,
+  "aliases": ["mate 90 pro"],
+  "source": "https://www.gsmarena.com/huawei_mate_90_pro_5g-14983.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "rotation": "ccw"
+}

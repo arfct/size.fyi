@@ -1,0 +1,43 @@
+{
+  "slug": "motorola-razr-fold",
+  "name": "Motorola Razr Fold",
+  "make": "Motorola",
+  "rank": 78,
+  "category": "phone",
+  "year": 2026,
+  "aliases": ["razr fold", "moto razr fold", "razr fold open", "razr fold closed"],
+  "source": "https://en-us.support.motorola.com/app/answers/detail/a_id/193612/~/specifications---motorola-razr-fold-2026",
+  "defaultState": "closed",
+  "states": [
+    {
+      "label": "closed",
+      "h": 160.1,
+      "w": 73.6,
+      "d": 10,
+      "radius": 11,
+      "radiusAxis": "z",
+      "radiusInner": 2,
+      "seam": true,
+      "screen": {
+        "h": 154.1,
+        "w": 66.0,
+        "radius": 8
+      },
+      "rotation": "cw"
+    },
+    {
+      "label": "open",
+      "h": 160.1,
+      "w": 144.5,
+      "d": 4.7,
+      "radius": 9,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 153.0,
+        "w": 137.5,
+        "radius": 8
+      },
+      "rotation": "cw"
+    }
+  ]
+}

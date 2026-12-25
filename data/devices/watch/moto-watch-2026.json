@@ -1,0 +1,20 @@
+{
+  "slug": "moto-watch-2026",
+  "name": "Moto Watch (2026)",
+  "make": "Motorola",
+  "rank": 60,
+  "category": "watch",
+  "h": 47,
+  "w": 47,
+  "d": 12,
+  "year": 2026,
+  "aliases": ["moto watch", "motorola watch"],
+  "source": "https://www.gsmarena.com/motorola_moto_watch-14403.php",
+  "radius": 23.5,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 36.3,
+    "w": 36.3,
+    "radius": 18.1
+  }
+}

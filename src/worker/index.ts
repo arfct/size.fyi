@@ -1,7 +1,7 @@
 import { cardFingerprint } from '../shared/ar';
 import { formatDims } from '../shared/dimensions';
 import type { Catalog, ComparisonItem, Device } from '../shared/types';
-import { itemDims } from '../shared/types';
+import { itemDims, itemLabel } from '../shared/types';
 import { catalogBySlug, comparisonTitle, decodeComparison } from '../shared/urlCodec';
 import { arModel } from './ar';
 import {
@@ -158,10 +158,7 @@ export default {
         : 'size.fyi — compare the size of anything';
       const desc = items.length
         ? `Compare sizes in 3D: ${items
-            .map(
-              (i) =>
-                `${i.kind === 'device' ? i.device.name : i.name} (${formatDims(itemDims(i), 'metric')})`,
-            )
+            .map((i) => `${itemLabel(i)} (${formatDims(itemDims(i), 'metric')})`)
             .join(' vs ')}`
         : 'Compare the size of devices and everyday objects in 3D.';
       const ogPath = items.length ? url.pathname : HERO;

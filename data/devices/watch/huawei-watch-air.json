@@ -1,0 +1,20 @@
+{
+  "slug": "huawei-watch-air",
+  "name": "Huawei Watch Air",
+  "make": "Huawei",
+  "rank": 64,
+  "category": "watch",
+  "h": 43.1,
+  "w": 39.2,
+  "d": 6.9,
+  "year": 2026,
+  "aliases": ["watch air"],
+  "source": "https://consumer.huawei.com/en/wearables/watch-air/specs/",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 37.2,
+    "w": 31.6,
+    "radius": 8
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "motorola-edge-70",
+  "name": "Motorola Edge 70",
+  "make": "Motorola",
+  "rank": 62,
+  "category": "phone",
+  "h": 159.9,
+  "w": 74,
+  "d": 6,
+  "year": 2025,
+  "aliases": ["edge 70", "moto edge 70"],
+  "source": "https://www.gsmarena.com/motorola_edge_70_5g-14216.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 155.2,
+    "w": 69.8,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

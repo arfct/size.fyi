@@ -191,3 +191,26 @@ test('empty-query suggestions are filtered to the categories already in the comp
   // And the already-added phone isn't re-suggested.
   expect(labels.some((l) => l.includes('Phone X'))).toBe(false);
 });
+
+test('a rumored device is marked in the results', async () => {
+  const phone = { category: 'phone', h: 150, w: 70, d: 8 };
+  vi.stubGlobal(
+    'fetch',
+    vi.fn().mockResolvedValue({
+      ok: true,
+      json: () =>
+        Promise.resolve({
+          version: 1,
+          devices: [
+            { ...phone, slug: 'phone-1', name: 'Phone 1' },
+            { ...phone, slug: 'phone-2', name: 'Phone 2', rumored: true },
+          ],
+        }),
+    }),
+  );
+  const user = userEvent.setup();
+  setup();
+  await user.type(await screen.findByPlaceholderText('Search'), 'phone');
+  expect(await screen.findByRole('option', { name: /Phone 2/ })).toHaveTextContent('Rumored');
+  expect(screen.getByRole('option', { name: /Phone 1/ })).not.toHaveTextContent('Rumored');
+});

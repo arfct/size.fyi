@@ -1,0 +1,50 @@
+{
+  "slug": "galaxy-z-trifold",
+  "name": "Galaxy Z TriFold",
+  "make": "Samsung",
+  "rank": 80,
+  "category": "phone",
+  "year": 2025,
+  "aliases": [
+    "trifold",
+    "tri fold",
+    "z trifold",
+    "galaxy trifold",
+    "trifold open",
+    "trifold folded"
+  ],
+  "source": "https://news.samsung.com/global/introducing-galaxy-z-trifold-the-shape-of-whats-next-in-mobile-innovation",
+  "defaultState": "closed",
+  "states": [
+    {
+      "label": "closed",
+      "h": 159.2,
+      "w": 75,
+      "d": 12.9,
+      "radius": 11,
+      "radiusAxis": "z",
+      "radiusInner": 2,
+      "seam": true,
+      "screen": {
+        "h": 151.8,
+        "w": 65.0,
+        "radius": 8
+      },
+      "rotation": "cw"
+    },
+    {
+      "label": "open",
+      "h": 159.2,
+      "w": 214.1,
+      "d": 4.2,
+      "radius": 9,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 150.2,
+        "w": 204.8,
+        "radius": 8
+      },
+      "rotation": "cw"
+    }
+  ]
+}

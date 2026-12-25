@@ -1,0 +1,43 @@
+{
+  "slug": "huawei-mate-xt-2",
+  "name": "Huawei Mate XT 2",
+  "make": "Huawei",
+  "rank": 76,
+  "category": "phone",
+  "year": 2026,
+  "aliases": ["mate xt 2", "mate xt", "huawei trifold", "huawei tri fold"],
+  "source": "https://www.gsmarena.com/huawei_mate_xt_2_ultimate_5g-14929.php",
+  "defaultState": "closed",
+  "states": [
+    {
+      "label": "closed",
+      "h": 157.2,
+      "w": 77,
+      "d": 12.3,
+      "radius": 11,
+      "radiusAxis": "z",
+      "radiusInner": 2,
+      "seam": true,
+      "screen": {
+        "h": 149.6,
+        "w": 69.8,
+        "radius": 8
+      },
+      "rotation": "cw"
+    },
+    {
+      "label": "open",
+      "h": 157.2,
+      "w": 219.2,
+      "d": 4,
+      "radius": 9,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 148.7,
+        "w": 212.1,
+        "radius": 8
+      },
+      "rotation": "cw"
+    }
+  ]
+}

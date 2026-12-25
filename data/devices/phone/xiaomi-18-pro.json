@@ -1,0 +1,21 @@
+{
+  "slug": "xiaomi-18-pro",
+  "name": "Xiaomi 18 Pro",
+  "make": "Xiaomi",
+  "rank": 78,
+  "category": "phone",
+  "h": 151.8,
+  "w": 72,
+  "d": 8.5,
+  "year": 2026,
+  "aliases": ["mi 18 pro"],
+  "source": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 147.7,
+    "w": 67.9,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

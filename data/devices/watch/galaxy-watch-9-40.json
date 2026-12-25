@@ -1,0 +1,20 @@
+{
+  "slug": "galaxy-watch-9-40",
+  "name": "Galaxy Watch9 (40mm)",
+  "make": "Samsung",
+  "rank": 72,
+  "category": "watch",
+  "h": 42.7,
+  "w": 40.4,
+  "d": 8.6,
+  "year": 2026,
+  "aliases": ["galaxy watch 9 40", "galaxy watch 8 40", "watch 9 40mm"],
+  "source": "https://news.samsung.com/us/samsung-galaxy-watch-ultra2-watch9-health-companion/",
+  "radius": 15,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 34,
+    "w": 34,
+    "radius": 17.0
+  }
+}

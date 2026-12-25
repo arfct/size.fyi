@@ -1,0 +1,20 @@
+{
+  "slug": "galaxy-watch-ultra-2",
+  "name": "Galaxy Watch Ultra2",
+  "make": "Samsung",
+  "rank": 82,
+  "category": "watch",
+  "h": 47.4,
+  "w": 47.1,
+  "d": 10.7,
+  "year": 2026,
+  "aliases": ["galaxy watch ultra", "galaxy watch ultra 2", "watch ultra 2"],
+  "source": "https://news.samsung.com/us/samsung-galaxy-watch-ultra2-watch9-health-companion/",
+  "radius": 17,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 38.5,
+    "w": 38.5,
+    "radius": 19.2
+  }
+}

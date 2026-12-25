@@ -1,7 +1,7 @@
 import { ImageResponse } from 'workers-og';
 import { formatDims, pickUnitFor } from '../shared/dimensions';
 import type { ComparisonItem, ResolvedDims, Units } from '../shared/types';
-import { itemDims, sortVolume } from '../shared/types';
+import { itemDims, itemLabel, sortVolume } from '../shared/types';
 import { computeTargets } from '../three/layout';
 
 // Mirror of the app palette (src/app/palette.ts). Kept in sync by hand so the Worker stays free of
@@ -153,7 +153,7 @@ export function renderOgImage(items: ComparisonItem[], units: Units, fonts: OgFo
   // average advance is a shade over half its size at these weights. One size for the whole card rather
   // than per label: mixed type sizes across three otherwise identical captions read as a mistake.
   const fitted = placed.map((p, n) => {
-    const name = p.item.kind === 'device' ? p.item.device.name : p.item.name;
+    const name = itemLabel(p.item);
     const dimsText = formatDims(p.d, units, unit);
     const need = Math.max(name.length * 0.58, dimsText.length * 0.46);
     return slotOf(n) / need;
@@ -197,7 +197,7 @@ export function renderOgImage(items: ComparisonItem[], units: Units, fonts: OgFo
       },
       [
         // nowrap so a long name can't push its dimensions line out of step with the others'.
-        text(p.item.kind === 'device' ? p.item.device.name : p.item.name, {
+        text(itemLabel(p.item), {
           fontSize: nameSize,
           fontWeight: 600,
           color: '#1c1917',

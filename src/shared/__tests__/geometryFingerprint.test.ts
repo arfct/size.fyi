@@ -174,3 +174,10 @@ test('geometryKey names the rotated layer, only where a rotation exists', () => 
   expect(geometryKey(dev(duo), undefined, true)).toBe('fold-closed-rotated');
   expect(geometryKey(dev(fold()), 'open', true)).toBe('fold-open');
 });
+
+// Announced at exactly the leaked size: the label on the card goes away, the shape doesn't change.
+test('dropping the rumored flag moves the card fingerprint but not the geometry one', () => {
+  const leaked = device({ rumored: true });
+  expect(geometryFingerprint([leaked])).toBe(geometryFingerprint([device()]));
+  expect(cardFingerprint([leaked])).not.toBe(cardFingerprint([device()]));
+});

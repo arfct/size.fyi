@@ -1,0 +1,21 @@
+{
+  "slug": "motorola-edge-2026",
+  "name": "Motorola Edge (2026)",
+  "make": "Motorola",
+  "rank": 64,
+  "category": "phone",
+  "h": 152.3,
+  "w": 72,
+  "d": 7.2,
+  "year": 2026,
+  "aliases": ["motorola edge", "moto edge", "edge 2026"],
+  "source": "https://en-us.support.motorola.com/app/answers/detail/a_id/193052/~/specifications---motorola-edge-2026",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 145.3,
+    "w": 66.9,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

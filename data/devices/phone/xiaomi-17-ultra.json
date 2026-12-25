@@ -1,0 +1,21 @@
+{
+  "slug": "xiaomi-17-ultra",
+  "name": "Xiaomi 17 Ultra",
+  "make": "Xiaomi",
+  "rank": 72,
+  "category": "phone",
+  "h": 162.9,
+  "w": 77.6,
+  "d": 8.3,
+  "year": 2026,
+  "aliases": ["17 ultra", "mi 17 ultra"],
+  "source": "https://www.gsmarena.com/xiaomi_17_ultra_5g-14380.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 159.2,
+    "w": 73.3,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

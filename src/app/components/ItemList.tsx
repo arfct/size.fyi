@@ -302,7 +302,10 @@ export default function ItemList({
                   onRemove={() => dispatch({ type: 'remove', index: i })}
                 />
               </div>
-              <p className="text-[13px] text-stone-500">{formatDims(dims, state.units, unit)}</p>
+              <p className="text-[13px] text-stone-500">
+                {formatDims(dims, state.units, unit)}
+                {item.kind === 'device' && item.device.rumored ? ' · Rumored' : null}
+              </p>
             </div>
           </li>
         );

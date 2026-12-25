@@ -1,0 +1,21 @@
+{
+  "slug": "motorola-signature",
+  "name": "Motorola Signature",
+  "make": "Motorola",
+  "rank": 66,
+  "category": "phone",
+  "h": 162.1,
+  "w": 76.4,
+  "d": 7,
+  "year": 2026,
+  "aliases": ["moto signature", "signature 2026"],
+  "source": "https://www.gsmarena.com/motorola_signature_5g-14397.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 157.2,
+    "w": 71.5,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

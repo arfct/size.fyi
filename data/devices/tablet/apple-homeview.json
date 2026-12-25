@@ -1,0 +1,33 @@
+{
+  "slug": "apple-homeview",
+  "name": "Apple HomeView",
+  "make": "Apple",
+  "rank": 80,
+  "category": "tablet",
+  "year": 2026,
+  "aliases": ["homeview", "home view", "home hub", "homepad"],
+  "source": "https://www.apple.com/apple-homeview/specs/",
+  "url": "https://www.apple.com/apple-homeview/",
+  "defaultState": "tabletop",
+  "states": [
+    {
+      "label": "tabletop",
+      "h": 173.2,
+      "w": 145.5,
+      "d": 130.2
+    },
+    {
+      "label": "wall",
+      "h": 145.5,
+      "w": 145.5,
+      "d": 9.8,
+      "radius": 12,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 125.4,
+        "w": 125.4,
+        "radius": 8
+      }
+    }
+  ]
+}

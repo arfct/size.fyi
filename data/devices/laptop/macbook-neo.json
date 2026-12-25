@@ -1,0 +1,14 @@
+{
+  "slug": "macbook-neo",
+  "name": "MacBook Neo",
+  "make": "Apple",
+  "rank": 94,
+  "category": "laptop",
+  "h": 206.4,
+  "w": 297.5,
+  "d": 12.7,
+  "year": 2026,
+  "aliases": ["neo", "macbook neo 13"],
+  "source": "https://support.apple.com/en-in/126322",
+  "url": "https://www.apple.com/macbook-neo/"
+}

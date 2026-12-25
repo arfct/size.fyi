@@ -1,0 +1,21 @@
+{
+  "slug": "motorola-signature-27",
+  "name": "Motorola Signature 27",
+  "make": "Motorola",
+  "rank": 72,
+  "category": "phone",
+  "h": 162,
+  "w": 77,
+  "d": 8,
+  "year": 2026,
+  "aliases": ["signature 27", "moto signature 27"],
+  "source": "https://en-us.support.motorola.com/app/answers/detail/a_id/193868/~/specifications---motorola-signature-27",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 156.5,
+    "w": 71.8,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

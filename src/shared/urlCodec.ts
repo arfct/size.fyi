@@ -143,6 +143,7 @@ export function comparisonTitle(items: ComparisonItem[]): string {
       const parts = [
         i.device.states?.length && label ? label : undefined,
         i.rotated ? orientation(itemDims(i)) : undefined,
+        i.device.rumored ? 'rumored' : undefined,
       ].filter((p): p is string => p !== undefined);
       return parts.length ? `${i.device.name} (${parts.join(', ')})` : i.device.name;
     })

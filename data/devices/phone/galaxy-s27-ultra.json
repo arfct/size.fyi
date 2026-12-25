@@ -1,0 +1,22 @@
+{
+  "slug": "galaxy-s27-ultra",
+  "name": "Galaxy S27 Ultra",
+  "make": "Samsung",
+  "rank": 88,
+  "category": "phone",
+  "h": 163.8,
+  "w": 78.3,
+  "d": 8,
+  "year": 2027,
+  "rumored": true,
+  "aliases": ["s27 ultra", "s27u", "samsung s27 ultra"],
+  "source": "https://www.androidheadlines.com/samsung-galaxy-s27-ultra",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 158.5,
+    "w": 74.2,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

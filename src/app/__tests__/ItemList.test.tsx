@@ -354,3 +354,24 @@ test('geometry without a rotation gets no orientation toggle', async () => {
   await user.click(screen.getByRole('button', { name: 'Options for Fold' }));
   expect(screen.queryByRole('menuitemcheckbox')).toBeNull();
 });
+
+test('only a rumored device is marked as one', () => {
+  const phone = (name: string, rumored?: true): ComparisonItem => ({
+    kind: 'device',
+    device: { slug: name.toLowerCase(), name, category: 'phone', h: 150, w: 70, d: 8, rumored },
+  });
+  function RumorHarness() {
+    const { dispatch } = useComparison();
+    useEffect(() => {
+      dispatch({ type: 'load', items: [phone('Leaked', true), phone('Shipping')], missing: [] });
+    }, [dispatch]);
+    return <ItemList onEdit={() => {}} />;
+  }
+  render(
+    <ComparisonProvider>
+      <RumorHarness />
+    </ComparisonProvider>,
+  );
+  expect(rowFor('Leaked')).toHaveTextContent('Rumored');
+  expect(rowFor('Shipping')).not.toHaveTextContent('Rumored');
+});

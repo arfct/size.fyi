@@ -275,3 +275,12 @@ describe('rotated alternates', () => {
     );
   });
 });
+
+test('a rumored device says so in the title, after its state, and not in its URL', () => {
+  const leaked = { ...fold, rumored: true };
+  expect(comparisonTitle([dev({ ...iphone, rumored: true })])).toBe('iPhone 16 Pro (rumored)');
+  expect(comparisonTitle([{ ...dev(leaked), state: 'open' } as ComparisonItem])).toBe(
+    'Galaxy Z Fold8 (open, rumored)',
+  );
+  expect(encodeComparison([dev(leaked)])).toBe(encodeComparison([dev(fold)]));
+});

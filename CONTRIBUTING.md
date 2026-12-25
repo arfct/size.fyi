@@ -25,6 +25,7 @@ One device per file keeps pull requests small, reviewable, and conflict-free —
   "make": "Apple",                // optional: manufacturer
   "model": "A3001",               // optional: model number
   "year": 2026,                   // optional: release year
+  "rumored": true,                // optional: not announced yet, dimensions are leaked (see Rumored devices)
   "rank": 50,                     // optional: sort weight (higher = more prominent in search)
   "source": "https://…",          // optional: where the dimensions came from (encouraged)
   "url": "https://…",             // optional: product page (must be https://)
@@ -46,6 +47,12 @@ One device per file keeps pull requests small, reviewable, and conflict-free —
   }
 }
 ```
+
+### Rumored devices
+
+Set `"rumored": true` on a device its maker hasn't announced. `source` must then link the report the dimensions came from. The app marks the device "Rumored" in search, in the comparison, and on share cards, and leaves it out of the suggestions.
+
+When the maker publishes dimensions, replace the leaked ones, update `source`, and delete the `rumored` line. If the device ships under another name, list the old slug in `slugAliases` so shared links keep working.
 
 ### Rounding
 

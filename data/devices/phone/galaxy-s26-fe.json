@@ -1,0 +1,21 @@
+{
+  "slug": "galaxy-s26-fe",
+  "name": "Galaxy S26 FE",
+  "make": "Samsung",
+  "rank": 70,
+  "category": "phone",
+  "h": 161.6,
+  "w": 76.9,
+  "d": 7.4,
+  "year": 2026,
+  "aliases": ["s26 fe", "galaxy s26 fe", "s26 fan edition"],
+  "source": "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s26-fe-pistachio-128gb-sm-s741blgdeub/",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 154.5,
+    "w": 71.3,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

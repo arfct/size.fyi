@@ -278,6 +278,12 @@ for (const file of await jsonFiles(DATA_DIR)) {
       (typeof d.rank !== 'number' || d.rank < 0 || !Number.isFinite(d.rank))
     )
       errors.push(`${id}: rank must be a non-negative number`);
+    // Only `true` is written: an announced device drops the key. A leak has to say whose leak it is.
+    if (d.rumored !== undefined) {
+      if (d.rumored !== true) errors.push(`${id}: rumored must be true, or left out`);
+      if (typeof d.source !== 'string' || !/^https:\/\/\S+$/.test(d.source))
+        errors.push(`${id}: a rumored device needs an https:// source for its dimensions`);
+    }
     if (d.url !== undefined && (typeof d.url !== 'string' || !/^https:\/\/\S+$/.test(d.url)))
       errors.push(`${id}: url must be an https:// string`);
     // Only when the device owns it: a stateful device's models are checked per state, and the default
@@ -297,6 +303,7 @@ for (const file of await jsonFiles(DATA_DIR)) {
       'rank',
       'url',
       'year',
+      'rumored',
       'aliases',
       'slugAliases',
       'rotation',

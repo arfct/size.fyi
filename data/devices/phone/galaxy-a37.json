@@ -1,0 +1,21 @@
+{
+  "slug": "galaxy-a37",
+  "name": "Galaxy A37",
+  "make": "Samsung",
+  "rank": 62,
+  "category": "phone",
+  "h": 162.9,
+  "w": 78.2,
+  "d": 7.4,
+  "year": 2026,
+  "aliases": ["a37", "samsung a37", "galaxy a36", "a36"],
+  "source": "https://www.gsmarena.com/samsung_galaxy_a37_5g-14378.php",
+  "radius": 11,
+  "radiusAxis": "z",
+  "screen": {
+    "h": 154.5,
+    "w": 71.3,
+    "radius": 8
+  },
+  "rotation": "ccw"
+}

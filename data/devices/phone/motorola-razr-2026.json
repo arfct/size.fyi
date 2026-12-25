@@ -1,0 +1,42 @@
+{
+  "slug": "motorola-razr-2026",
+  "name": "Motorola Razr (2026)",
+  "make": "Motorola",
+  "rank": 70,
+  "category": "phone",
+  "year": 2026,
+  "aliases": ["razr", "motorola razr", "razr 2026", "razr 70", "razr 2025", "razr 60"],
+  "source": "https://www.gsmarena.com/motorola_razr_2026-14640.php",
+  "defaultState": "closed",
+  "states": [
+    {
+      "label": "closed",
+      "h": 88.1,
+      "w": 74,
+      "d": 15.9,
+      "radius": 18,
+      "radiusAxis": "z",
+      "seam": true,
+      "screen": {
+        "h": 65.0,
+        "w": 64.4,
+        "radius": 8
+      },
+      "rotation": "cw"
+    },
+    {
+      "label": "open",
+      "h": 171.3,
+      "w": 74,
+      "d": 7.3,
+      "radius": 11,
+      "radiusAxis": "z",
+      "screen": {
+        "h": 162.2,
+        "w": 66.4,
+        "radius": 8
+      },
+      "rotation": "cw"
+    }
+  ]
+}
