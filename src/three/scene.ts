@@ -613,7 +613,12 @@ const LABEL_CHARS = 14;
 
 export function createScene(container: HTMLElement, callbacks: SceneCallbacks = {}): SizeScene {
   const scene = new THREE.Scene();
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  // The scene draws on demand, so without preserveDrawingBuffer a feedback screenshot of it is blank.
+  const renderer = new THREE.WebGLRenderer({
+    antialias: true,
+    alpha: true,
+    preserveDrawingBuffer: true,
+  });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   container.appendChild(renderer.domElement);
 

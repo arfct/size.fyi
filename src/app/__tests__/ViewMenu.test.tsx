@@ -112,3 +112,12 @@ test('hides the projection row in the flat views, where it would do nothing', as
   // Layout still applies, so its row stays.
   expect(screen.getByRole('menuitemcheckbox', { name: /^Stack/ })).toBeInTheDocument();
 });
+
+test('Feedback carries the id embed.js listens for, and closes the menu', async () => {
+  const user = open();
+  await user.click(screen.getByRole('button', { name: /view: 3d/i }));
+  const item = screen.getByRole('menuitem', { name: 'Feedback' });
+  expect(item).toHaveAttribute('id', 'feedback');
+  await user.click(item);
+  expect(screen.queryByRole('menu')).toBeNull();
+});

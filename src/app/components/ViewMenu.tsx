@@ -172,6 +172,18 @@ export default function ViewMenu() {
               {label(u.label, state.units === u.units)}
             </button>
           ))}
+
+          <hr className="my-1 border-t border-stone-200 dark:border-stone-800" />
+          {/* embed.js in index.html opens the feedback sheet from a click on this id. */}
+          <button
+            id="feedback"
+            type="button"
+            role="menuitem"
+            onClick={() => setOpen(false)}
+            className={itemClass(false)}
+          >
+            {label('Feedback', false)}
+          </button>
         </div>
       )}
     </div>
